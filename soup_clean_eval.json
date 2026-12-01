@@ -1,0 +1,8 @@
+﻿{
+  "model": "SOUP (A+B+C average)",
+  "dev_score_pct": 85.0,
+  "clean_heldout38_score_pct": 68.0,
+  "clean_items": 35,
+  "gap_pct": 17.0,
+  "note": "Clean heldout from heldout38 with zero training prefix overlap. Dev score is memorization-inflated."
+}
